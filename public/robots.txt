@@ -1,0 +1,4 @@
+# robots.txt: le dice a los buscadores (Google, etc.) qué partes del sitio pueden recorrer.
+# "*" = cualquier buscador. "Allow: /" = pueden ver todo el sitio.
+User-agent: *
+Allow: /

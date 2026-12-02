@@ -1,0 +1,15 @@
+# Renata Mandelman — Portfolio "Split View"
+
+> Portfolio de Renata Mandelman, diseñadora multimedial de Buenos Aires. Hace videos para redes, diseño y páginas web para marcas y emprendimientos. En el sitio se elige desde cuál de las tres áreas ver su trabajo.
+
+## Áreas
+
+- Redes sociales: videos para marcas como Vichy, CeraVe y Muydinnette, y manejo de redes de emprendimientos.
+- Diseño: diseño gráfico, apps y webs, y motion.
+- Programación: páginas web hechas por ella, como Mentes Brillantes, Estudio de diseño y Keipana.
+
+## Links
+
+- [Portfolio](https://portfolio-mandelman-renata.vercel.app): el sitio publicado.
+- [Código del portfolio](https://github.com/renatamandelman/portfolio_mandelmanRenata): repositorio con el README y la bitácora del proceso.
+- [GitHub](https://github.com/renatamandelman): sus otros proyectos.

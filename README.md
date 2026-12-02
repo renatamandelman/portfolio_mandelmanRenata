@@ -25,7 +25,7 @@ npm run preview    # sirve /dist localmente para probar el build
 ```
 ├── astro.config.mjs        # Config de Astro + Tailwind (plugin Vite)
 ├── README.md               # Documentación + bitácora de proceso
-├── public/                 # Archivos estáticos (favicon, imágenes, videos)
+├── public/                 # Archivos estáticos (favicon, imágenes, videos, robots.txt y llms.txt)
 └── src/
     ├── components/         # Componentes propios (Hero, ViewToggle, ProjectCard, BrowserCard, DynamicApiWidget, ProjectLink)
     ├── data/profile.ts     # Todos los datos: textos, áreas, videos, diseños, proyectos, herramientas
@@ -254,6 +254,15 @@ Este día rehice la estructura. Probé varias versiones hasta que una me cerró.
 
 - La palabra PORTFOLIO del hero era blanca y casi no se veía sobre el fondo verde agua. La pasé a verde petróleo (`accent-ink`) y le saqué la sombra, que ya no hacía falta.
 - Armé la portada A4 del documento de entrega con la misma estética que la home. Al pasarla a PDF las sombras salían como manchas grises, así que las cambié por bordes finos.
+
+---
+
+### Día 7 — 02/12 (correcciones)
+
+En la corrección me dijeron que la API estaba bien implementada y que me faltaba agregar `robots.txt` y `llms.txt`.
+- `robots.txt` le dice a los buscadores qué pueden recorrer. Puse que pueden ver todo el sitio.
+- `llms.txt` es un resumen en texto del portfolio pensado para que lo lean las IA: quién soy, mis tres áreas y los links al sitio y al repo.
+- Los dos van en `public/`, porque Astro copia esa carpeta tal cual a la raíz del sitio. Así quedan en `/robots.txt` y `/llms.txt`.
 
 ---
 
